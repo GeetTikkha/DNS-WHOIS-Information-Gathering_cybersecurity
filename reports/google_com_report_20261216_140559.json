@@ -1,0 +1,126 @@
+{
+    "domain": "google.com",
+    "generated_at": "2026-12-16T14:05:59",
+    "dns_records": {
+        "A": {
+            "status": "Available",
+            "records": [
+                "192.178.177.100",
+                "192.178.177.139",
+                "192.178.177.113",
+                "192.178.177.102",
+                "192.178.177.138",
+                "192.178.177.101"
+            ],
+            "note": ""
+        },
+        "AAAA": {
+            "status": "Available",
+            "records": [
+                "2404:6800:4013:807::8b",
+                "2404:6800:4013:807::71",
+                "2404:6800:4013:807::65",
+                "2404:6800:4013:807::8a"
+            ],
+            "note": ""
+        },
+        "MX": {
+            "status": "Available",
+            "records": [
+                "10 smtp.google.com."
+            ],
+            "note": ""
+        },
+        "NS": {
+            "status": "Available",
+            "records": [
+                "ns1.google.com.",
+                "ns3.google.com.",
+                "ns2.google.com.",
+                "ns4.google.com."
+            ],
+            "note": ""
+        },
+        "TXT": {
+            "status": "Available",
+            "records": [
+                "\"apple-domain-verification=30afIBcvSuDV2PLX\"",
+                "\"onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0\"",
+                "\"work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6\"",
+                "\"arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K\"",
+                "\"cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b\"",
+                "\"docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e\"",
+                "\"atlassian-domain-verification=qHNgCEzbaPYwr8eufOCc6Uv/U/LU9BegUrQIKi7o3ixJb59FtxML7HPtQLk/WoI/\"",
+                "\"MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB\"",
+                "\"google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0\"",
+                "\"Z29vZ2xl\"",
+                "\"globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=\"",
+                "\"v=spf1 include:_spf.google.com ~all\"",
+                "\"onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc\"",
+                "\"facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95\""
+            ],
+            "note": ""
+        },
+        "CNAME": {
+            "status": "Unavailable",
+            "records": [],
+            "note": "No answer returned for this record type."
+        },
+        "SOA": {
+            "status": "Available",
+            "records": [
+                "ns1.google.com. dns-admin.google.com. 1043926239 900 900 1800 60"
+            ],
+            "note": ""
+        }
+    },
+    "whois": {
+        "status": "Available",
+        "note": "",
+        "fields": {
+            "domain_name": "GOOGLE.COM",
+            "registrar": "MarkMonitor Inc.",
+            "creation_date": [
+                "1997-09-15T04:00:00+00:00",
+                "1997-09-15T07:00:00+00:00"
+            ],
+            "expiration_date": [
+                "2028-09-14T04:00:00+00:00",
+                "2028-09-14T07:00:00+00:00",
+                "2028-09-13T07:00:00+00:00"
+            ],
+            "updated_date": [
+                "2019-09-09T15:39:04+00:00",
+                "2024-08-02T02:17:33+00:00"
+            ],
+            "name_servers": [
+                "NS1.GOOGLE.COM",
+                "NS2.GOOGLE.COM",
+                "NS3.GOOGLE.COM",
+                "NS4.GOOGLE.COM"
+            ],
+            "status": [
+                "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+                "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+                "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+                "serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited",
+                "serverTransferProhibited https://icann.org/epp#serverTransferProhibited",
+                "serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited",
+                "clientUpdateProhibited",
+                "clientTransferProhibited",
+                "clientDeleteProhibited",
+                "serverUpdateProhibited",
+                "serverTransferProhibited",
+                "serverDeleteProhibited",
+                "active"
+            ],
+            "emails": "abusecomplaints@markmonitor.com",
+            "org": "REDACTED FOR PRIVACY",
+            "country": "US"
+        }
+    },
+    "analysis": [
+        "CNAME record: Unavailable - No answer returned for this record type.",
+        "Nameserver comparison: DNS and WHOIS nameservers match."
+    ]
+}
